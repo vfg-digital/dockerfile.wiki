@@ -15,5 +15,6 @@ Twistlock non-readonly paths:
 |/twistlock_console/config/|/var/lib/twistlock-config||
 |/dev/log|/dev/log|Logging|
 |/var/run/docker.sock|/var/run/docker.sock|Docker socket - Can be overwritten by environment variable: DOCKER_SOCKET|
+||/var/lib/twistlock/scripts/|Config file location|
 
 
